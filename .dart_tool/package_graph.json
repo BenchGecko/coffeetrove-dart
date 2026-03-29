@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "coffeetrove"
+  ],
+  "packages": [
+    {
+      "name": "coffeetrove",
+      "version": "0.1.1",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}
